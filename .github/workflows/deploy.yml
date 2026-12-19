@@ -65,7 +65,7 @@ jobs:
           cd "$APP_DIR"
           cp -r index.html sw.js manifest.json css js assets .nojekyll .well-known "$GITHUB_WORKSPACE/_site/"
           [ -f _headers ] && cp _headers "$GITHUB_WORKSPACE/_site/" || true
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - id: deployment
